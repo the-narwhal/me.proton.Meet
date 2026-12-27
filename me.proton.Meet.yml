@@ -274,8 +274,8 @@ modules:
       # ── Upstream source ───────────────────────────────────────────────────
       - type: git
         url: https://github.com/ProtonMail/WebClients
-        tag: proton-meet@0.4.16.1
-        commit: f63f0de4681c5218991ae682e6a40312f7b4f917
+        tag: proton-meet@0.4.43.1
+        commit: 2fac12f8086cde1f4419e57a696a2bcc75500799
         x-checker-data:
           type: git
           tag-pattern: ^proton-meet@([\d.]+)$
